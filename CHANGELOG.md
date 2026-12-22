@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.3.5](https://github.com/the-basilisk-ai/squad-mcp/compare/v4.3.4...v4.3.5) (2026-12-22)
+
+
+### Bug Fixes
+
+* **deps:** remediate Dependabot security advisories ([#224](https://github.com/the-basilisk-ai/squad-mcp/issues/224)) ([3efb6a3](https://github.com/the-basilisk-ai/squad-mcp/commit/3efb6a3d6e937d71525738ed9f0b59b96bf52802))
+
 ## [4.3.4](https://github.com/the-basilisk-ai/squad-mcp/compare/v4.3.3...v4.3.4) (2026-12-14)
 
 
